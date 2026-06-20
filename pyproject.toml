@@ -1,0 +1,21 @@
+[project]
+name = "youtube-maker"
+version = "0.1.0"
+description = "Local YouTube to Shorts/TikTok clipping pipeline."
+requires-python = ">=3.10"
+dependencies = [
+  "python-dotenv>=1.0.0",
+  "yt-dlp>=2024.1.1",
+  "imageio-ffmpeg>=0.5.0",
+]
+
+[project.optional-dependencies]
+local-ai = [
+  "faster-whisper>=1.0.0",
+  "openai>=1.0.0",
+  "google-genai>=1.0.0",
+  "opencv-python>=4.8.0",
+]
+
+[project.scripts]
+youtube-maker = "youtube_maker.cli:main"
